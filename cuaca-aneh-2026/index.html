@@ -136,7 +136,7 @@ const AWN=[];function awanDunia(lon,lat,ukuran,seed,zmin=0,zmax=99){const [x,y]=
   const b=el('image',{href:src,x:x-w/2+w*.06,y:y-h/2+h*.08,width:w,height:h,style:'filter:brightness(0) blur(3px)',opacity:.45},gBayang);
   const a=el('image',{href:src,x:x-w/2,y:y-h/2,width:w,height:h,opacity:.9},gAwan);AWN.push({a,b,zmin,zmax});}
 function awanZoom(){for(const k of AWN){const f=Math.max(0,Math.min(1,Math.min((C.z-k.zmin)/(k.zmin*.4||1),(k.zmax-C.z)/(k.zmax*.3))));k.a.setAttribute('opacity',.9*f);k.b.setAttribute('opacity',.45*f);}}
-[[-150,9,900],[-128,-7,760],[-176,-12,820],[172,13,700],[-102,15,720],[142,10,640],[-160,-20,860],[-138,20,700],[180,-4,620]].forEach((a,i)=>awanDunia(...a,i,0,5));  // Pasifik
+[[-172,24,700],[-124,-15,700],[-176,-12,820],[172,13,700],[-102,15,720],[142,10,640],[-160,-20,860],[-118,26,560],[180,-4,620]].forEach((a,i)=>awanDunia(...a,i,0,5));  // Pasifik
 [[95.2,2.6,46],[98.4,6.0,40],[99.9,1.4,52],[96.2,6.9,34],[101.6,3.6,44],[94.6,4.9,30]].forEach((a,i)=>awanDunia(...a,i+1,8,99));            // Sumatra utara
 [[111.2,-6.2,40],[113.8,-9.0,46],[114.8,-6.4,32],[110.0,-8.7,36]].forEach((a,i)=>awanDunia(...a,i+2,8,99));                   // Jawa Timur
 [[104,-1.5,150],[121,1.5,170],[128,-6.5,150],[110,4,140],[134,-2,150],[117,-10.4,120],[96,-4,130]].forEach((a,i)=>awanDunia(...a,i+3,2.6,11));       // Nusantara
@@ -223,12 +223,23 @@ function angkaJalan(at,sampai,nilai,dur=1.4){const o={v:0};tl.fromTo('#tengah',{
 /* ================= KOREOGRAFI ADEGAN 1 (0:00–0:40) ================= */
 WARP=false;caption();WARP=true;
 // 1 · Pasifik dilihat miring dari ketinggian, kamera turun pelan
-let f=fokus(-165,2,1.5);tl.set(C,{x:f[0],y:f[1],z:f[2],tilt:30,onUpdate:applyCam},0);[C._x,C._y,C._z]=f;
-zoom(0,...fokus(-160,1,1.85),3.6,'sine.inOut');
+/* PEMBUKA: satu gerak kamera utuh (0 → 5,4 dtk waktu VO), ease in-out.
+   Dari ketinggian yang menatap miring, turun mulus sampai menatap lurus ke Pasifik.
+   Zoom 'terlihat' (zoom × pembesaran akibat miring) dijaga naik terus pada skala log, jadi tidak ada tarik-ulur. */
+WARP=false;
+const KA=fokus(-170,8,1.0),KB=fokus(-148,0,2.4,W/2,H/2-60),TILT0=36,
+  zLihat0=Math.log(KA[2]*(1+TILT0/90)),zLihat1=Math.log(KB[2]);
+Object.assign(C,{x:KA[0],y:KA[1],z:KA[2],tilt:TILT0});   // keadaan awal = frame 0 (seek balik ke 0 tidak melompat)
+tl.set(C,{x:KA[0],y:KA[1],z:KA[2],tilt:TILT0,onUpdate:applyCam},0);
+const KP={v:0};
+tl.fromTo(KP,{v:0},{v:1,duration:5.4,ease:'power2.inOut',immediateRender:false,onUpdate(){const v=KP.v,
+    vt=gsap.parseEase('sine.inOut')(Math.min(1,v*1.15));          // tegak sedikit lebih dulu dari zoom
+  C.x=KA[0]+(KB[0]-KA[0])*v;C.y=KA[1]+(KB[1]-KA[1])*v;C.tilt=TILT0*(1-vt);
+  C.z=Math.exp(zLihat0+(zLihat1-zLihat0)*v)/(1+C.tilt/90);applyCam();}},0);
+[C._x,C._y,C._z]=KB;
+WARP=true;
 // 2 · menatap lurus ke bawah: bercak suhu laut memanas + kotak Niño 3.4
-miring(2.6,0,2.2);
 tl.to(hangat,{attr:{rx:(hx2-hx1)/2*1.1,ry:(hyN-hy1)*-1.6},duration:3.2,ease:'power2.out'},3.6);
-zoom(3.6,...fokus(-148,0,2.4,W/2,H/2-60),3.6);
 const [n1x,n1y]=titikPeta(-170,5),[n2x,n2y]=titikPeta(-120,-5);
 garisTepi(`M${n1x} ${n1y}H${n2x}V${n2y}H${n1x}Z`,5.0,{warna:'bahaya',w:3.5,dur:1.2,sampai:8.8});
 labelTitik(5.5,{lon:-145,lat:5,teks:'suhu laut <span class="bahaya">pecah rekor</span>',panjang:140,sampai:8.6});
