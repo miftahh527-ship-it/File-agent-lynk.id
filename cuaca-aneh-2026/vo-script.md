@@ -1,24 +1,24 @@
 # Cuaca Aneh Akhir 2026 — naskah VO (versi data tervalidasi)
 
-Suara: **Mawar – Warm Educator & Storyteller** (`4Yq4ejKhkWeLHtZevhaz`), model `eleven_multilingual_v2`, bahasa Indonesia.
+Suara: **Mawar – Warm Educator & Storyteller** (`4Yq4ejKhkWeLHtZevhaz`), model **`eleven_v4`** (pakai tag intonasi), bahasa Indonesia.
+Versi 1 (`eleven_multilingual_v2`) dinilai datar → diganti v4 + tag. Ukuran: rentang nada 5,4 → 8,9 semiton, dinamika 8,0 → 10,6 dB.
 Flow ElevenLabs: `MW8457RJl1GvETv1Gjfq` ("Cuaca Aneh 2026 — Adegan 1").
-Musik: `assets/audio/music.mp3` (eleven_music_v2, underscore dokumenter pelan, dipotong 33 dtk + fade), vol .14.
-SFX (eleven_text_to_sound_v2): sfx-swell (Pasifik memanas), sfx-whoosh (perpindahan kamera / menembus awan),
-sfx-ping (label & angka), sfx-hujan (hujan Jawa Timur).
+Musik: `assets/audio/music.mp3` (eleven_music_v2, dipotong 41 dtk + fade), vol .14.
+SFX: sfx-swell, sfx-whoosh, sfx-ping, sfx-hujan (eleven_text_to_sound_v2).
 
-| Klip | Mulai | Durasi | Naskah (diucapkan) |
+| Klip | Mulai | Durasi | Naskah + arahan intonasi |
 |---|---|---|---|
-| vo1.mp3 | 0,5 | 5,5 dtk | Tahun ini, ilmuwan iklim dunia kaget. Lautan Pasifik memanas, sampai memecahkan rekor. |
-| vo2.mp3 | 6,2 | 4,4 dtk | Fenomena yang namanya El Nino ini, biasanya bikin Indonesia kering kerontang. |
-| vo3.mp3 | 10,9 | 9,5 dtk | Tapi coba lihat berita minggu-minggu terakhir. Banjir di Aceh. Banjir di Langkat. Hujan tiga ratus lima puluh delapan milimeter dalam sehari, di Jawa Timur. |
-| vo4.mp3 | 20,8 | 10,7 dtk | Kok bisa, kemarau panjang dan banjir terjadi di tahun yang sama? Di video ini, kita bongkar pelan-pelan. Dan di akhir, ada hal penting yang perlu kamu siapkan, sebelum Desember. |
+| vo1.mp3 | 0,5 | 7,3 dtk | [curious] Tahun ini... ilmuwan iklim dunia KAGET. [dramatically] Lautan Pasifik memanas — sampai memecahkan REKOR! |
+| vo2.mp3 | 8,4 | 5,8 dtk | [warmly] Fenomena yang namanya El Nino ini... [curious] biasanya justru bikin Indonesia KERING kerontang. |
+| vo3.mp3 | 14,5 | 11,7 dtk | [mischievously] Tapi... coba lihat berita minggu-minggu terakhir. [serious] Banjir di Aceh. Banjir di Langkat. [surprised] Hujan tiga ratus lima puluh delapan milimeter... dalam SEHARI, di Jawa Timur! |
+| vo4.mp3 | 26,6 | 12,7 dtk | [curious] Kok bisa... kemarau panjang dan banjir, terjadi di tahun yang SAMA? [excited] Di video ini, kita bongkar pelan-pelan. [softly] Dan di akhir... ada hal PENTING yang perlu kamu siapkan — sebelum Desember. |
 
-Durasi adegan 1: 33 dtk (animasi dipetakan ke jeda kalimat VO lewat `JANGKAR` di src.html).
+Durasi adegan 1: 41 dtk (animasi dipetakan ke jeda kalimat VO lewat `JANGKAR` di src.html).
 
-## Adegan 1 — Hook (0:00–0:40) · video long 16:9
+## Adegan 1 — Hook (0:00–0:41) · video long 16:9
 
 Tahun ini, ilmuwan iklim dunia kaget. Lautan Pasifik memanas sampai memecahkan rekor.
-Fenomena yang namanya El Niño ini biasanya bikin Indonesia kering kerontang.
+Fenomena yang namanya El Niño ini biasanya justru bikin Indonesia kering kerontang.
 Tapi coba lihat berita minggu-minggu terakhir. Banjir di Aceh. Banjir di Langkat.
 Hujan 358 milimeter dalam sehari di Jawa Timur.
 Kok bisa, kemarau panjang dan banjir terjadi di tahun yang sama?

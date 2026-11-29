@@ -54,14 +54,14 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden}
 <script>
 /*PETADATA*/
 const $=s=>document.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const W=1920,H=1080,DUR=33,NS='http://www.w3.org/2000/svg';
+const W=1920,H=1080,DUR=41,NS='http://www.w3.org/2000/svg';
 function fit(){const s=Math.min(innerWidth/W,innerHeight/H);$('#stage').style.transform=`translate(-50%,-50%) scale(${s})`;}
 addEventListener('resize',fit);fit();
 const tl=gsap.timeline({paused:true});
 /* SINKRON VO: koreografi ditulis di 'waktu rancangan' (40 dtk), lalu dipetakan ke waktu suara asli
    lewat titik jangkar (awal tiap frasa VO, dari silencedetect). Caption memakai waktu VO langsung. */
-const JANGKAR=[[0,0],[.5,.5],[3.7,2.73],[7.7,6.2],[10.3,8.0],[13.3,10.9],[16.0,13.46],[17.9,14.82],[20.0,16.13],[24.8,19.94],
-  [25.2,20.8],[27.7,22.65],[30.4,24.07],[30.8,24.41],[34.1,26.98],[36.6,29.1],[39.4,31.15],[40,33]];
+const JANGKAR=[[0,0],[.5,.5],[3.7,3.99],[7.7,8.4],[10.3,11.0],[13.3,14.5],[16.0,18.35],[17.9,19.85],[20.0,21.3],[24.8,25.89],
+  [25.2,26.6],[27.7,29.7],[30.4,31.13],[30.8,31.4],[34.1,34.41],[36.6,37.0],[39.4,39.03],[40,41]];
 let WARP=true;
 function Tw(t){if(!WARP||typeof t!=='number')return t;for(let i=1;i<JANGKAR.length;i++){const [a0,b0]=JANGKAR[i-1],[a1,b1]=JANGKAR[i];
   if(t<=a1||i===JANGKAR.length-1)return b0+(t-a0)*(b1-b0)/(a1-a0);}return t;}
@@ -181,19 +181,19 @@ function drawLabels(){for(const L of LBL){const [sx,sy]=toScreen(L.x,L.y),ty=sy+
 /* ===== caption karaoke: berpindah ke dekat subjek seperti referensi (atas / bawah) ===== */
 const ATAS={x:W/2,y:110},BAWAH={x:W/2,y:838};
 const NASKAH=[
-  {at:.5, sampai:2.45, teks:'Tahun ini, ilmuwan iklim dunia kaget', kunci:{'iklim':'air'}, pos:BAWAH},
-  {at:2.73,sampai:5.65, teks:'Lautan Pasifik memanas sampai memecahkan rekor', kunci:{'Pasifik':'air','rekor':'bahaya'}, pos:BAWAH},
-  {at:6.2,sampai:8.0,teks:'Fenomena yang namanya El Niño ini', kunci:{'El':'bahaya','Niño':'bahaya'}, pos:ATAS},
-  {at:8.0,sampai:10.4,teks:'biasanya bikin Indonesia kering kerontang', kunci:{'Indonesia':'darat','kering':'bahaya','kerontang':'bahaya'}, pos:ATAS},
-  {at:10.9,sampai:13.15,teks:'Tapi coba lihat berita minggu-minggu terakhir', kunci:{}, pos:BAWAH},
-  {at:13.46,sampai:14.6,teks:'Banjir di Aceh', kunci:{'Banjir':'air','Aceh':'darat'}, pos:BAWAH},
-  {at:14.82,sampai:15.9,teks:'Banjir di Langkat', kunci:{'Banjir':'air','Langkat':'darat'}, pos:BAWAH},
-  {at:16.13,sampai:20.2,teks:'Hujan 358 milimeter dalam sehari di Jawa Timur', kunci:{'358':'bahaya','milimeter':'bahaya','Jawa':'darat','Timur':'darat'}, pos:BAWAH},
-  {at:20.8,sampai:22.65,teks:'Kok bisa, kemarau panjang dan banjir', kunci:{'kemarau':'bahaya','banjir':'air'}, pos:BAWAH},
-  {at:22.65,sampai:24.2,teks:'terjadi di tahun yang sama?', kunci:{}, pos:BAWAH},
-  {at:24.41,sampai:26.75,teks:'Di video ini, kita bongkar pelan-pelan', kunci:{}, pos:ATAS},
-  {at:26.98,sampai:29.1,teks:'Dan di akhir, ada hal penting', kunci:{'penting':'bahaya'}, pos:ATAS},
-  {at:29.1,sampai:31.6,teks:'yang perlu kamu siapkan sebelum Desember', kunci:{'Desember':'bahaya'}, pos:ATAS}];
+  {at:.5, sampai:3.6, teks:'Tahun ini, ilmuwan iklim dunia kaget', kunci:{'iklim':'air','kaget':'bahaya'}, pos:BAWAH},
+  {at:3.99,sampai:7.85, teks:'Lautan Pasifik memanas sampai memecahkan rekor', kunci:{'Pasifik':'air','rekor':'bahaya'}, pos:BAWAH},
+  {at:8.4,sampai:10.85,teks:'Fenomena yang namanya El Niño ini', kunci:{'El':'bahaya','Niño':'bahaya'}, pos:ATAS},
+  {at:11.0,sampai:13.95,teks:'biasanya justru bikin Indonesia kering kerontang', kunci:{'Indonesia':'darat','kering':'bahaya','kerontang':'bahaya'}, pos:ATAS},
+  {at:14.5,sampai:17.95,teks:'Tapi coba lihat berita minggu-minggu terakhir', kunci:{}, pos:BAWAH},
+  {at:18.35,sampai:19.6,teks:'Banjir di Aceh', kunci:{'Banjir':'air','Aceh':'darat'}, pos:BAWAH},
+  {at:19.85,sampai:21.0,teks:'Banjir di Langkat', kunci:{'Banjir':'air','Langkat':'darat'}, pos:BAWAH},
+  {at:21.3,sampai:26.0,teks:'Hujan 358 milimeter dalam sehari di Jawa Timur', kunci:{'358':'bahaya','milimeter':'bahaya','sehari':'bahaya','Jawa':'darat','Timur':'darat'}, pos:BAWAH},
+  {at:26.6,sampai:29.55,teks:'Kok bisa, kemarau panjang dan banjir', kunci:{'kemarau':'bahaya','banjir':'air'}, pos:BAWAH},
+  {at:29.7,sampai:31.2,teks:'terjadi di tahun yang sama?', kunci:{'sama':'bahaya'}, pos:BAWAH},
+  {at:31.4,sampai:34.2,teks:'Di video ini, kita bongkar pelan-pelan', kunci:{}, pos:ATAS},
+  {at:34.41,sampai:36.95,teks:'Dan di akhir, ada hal penting', kunci:{'penting':'bahaya'}, pos:ATAS},
+  {at:37.0,sampai:39.6,teks:'yang perlu kamu siapkan sebelum Desember', kunci:{'Desember':'bahaya'}, pos:ATAS}];
 const suku=w=>Math.max(1,(w.toLowerCase().match(/[aiueoñ]+/g)||[]).length+(/\d/.test(w)?w.replace(/\D/g,'').length*.6:0));
 function caption(){const box=$('#caption'),putih=css('--tinta');
   NASKAH.forEach(f=>{const d=document.createElement('div');d.className='frasa';const ws=f.teks.split(/\s+/),pos=f.pos||BAWAH;
@@ -288,19 +288,19 @@ if(q.has('debug')){const dbg=$('#dbg');dbg.style.display='flex';const sc=$('#dSc
 /* SUARA (diisi setelah gambar disetujui): VO ElevenLabs per paragraf + musik pelan + SFX */
 window.AUDIO_PLAN = {
   vo: [ {at:.5,  src:'assets/audio/vo1.mp3', vol:1},
-        {at:6.2, src:'assets/audio/vo2.mp3', vol:1},
-        {at:10.9,src:'assets/audio/vo3.mp3', vol:1},
-        {at:20.8,src:'assets/audio/vo4.mp3', vol:1} ],
-  sfx: [ {at:2.9,  src:'assets/audio/sfx-swell.mp3',  vol:.4},   // Pasifik memanas
-         {at:6.8,  src:'assets/audio/sfx-whoosh.mp3', vol:.3},   // menyeberang ke Indonesia
-         {at:11.5, src:'assets/audio/sfx-whoosh.mp3', vol:.45},  // menembus awan
-         {at:13.5, src:'assets/audio/sfx-ping.mp3',   vol:.35},  // label Aceh
-         {at:14.85,src:'assets/audio/sfx-ping.mp3',   vol:.35},  // label Langkat
-         {at:15.8, src:'assets/audio/sfx-whoosh.mp3', vol:.3},   // meluncur ke Jawa Timur
-         {at:16.9, src:'assets/audio/sfx-hujan.mp3',  vol:.5},   // hujan lebat
-         {at:17.4, src:'assets/audio/sfx-ping.mp3',   vol:.45},  // angka 358 mm
-         {at:22.05,src:'assets/audio/sfx-ping.mp3',   vol:.35},  // label Konawe
-         {at:24.25,src:'assets/audio/sfx-whoosh.mp3', vol:.25} ],// kamera naik
+        {at:8.4, src:'assets/audio/vo2.mp3', vol:1},
+        {at:14.5,src:'assets/audio/vo3.mp3', vol:1},
+        {at:26.6,src:'assets/audio/vo4.mp3', vol:1} ],
+  sfx: [ {at:4.1,  src:'assets/audio/sfx-swell.mp3',  vol:.4},   // Pasifik memanas
+         {at:9.3,  src:'assets/audio/sfx-whoosh.mp3', vol:.3},   // menyeberang ke Indonesia
+         {at:15.5, src:'assets/audio/sfx-whoosh.mp3', vol:.45},  // menembus awan
+         {at:18.4, src:'assets/audio/sfx-ping.mp3',   vol:.35},  // label Aceh
+         {at:19.9, src:'assets/audio/sfx-ping.mp3',   vol:.35},  // label Langkat
+         {at:20.95,src:'assets/audio/sfx-whoosh.mp3', vol:.3},   // meluncur ke Jawa Timur
+         {at:22.25,src:'assets/audio/sfx-hujan.mp3',  vol:.5},   // hujan lebat
+         {at:22.85,src:'assets/audio/sfx-ping.mp3',   vol:.45},  // angka 358 mm
+         {at:28.7, src:'assets/audio/sfx-ping.mp3',   vol:.35},  // label Konawe
+         {at:31.3, src:'assets/audio/sfx-whoosh.mp3', vol:.25} ],// kamera naik
   music: {src:'assets/audio/music.mp3', vol:.14}
 };
 var MF=(function(){var P=window.AUDIO_PLAN,T=window.OPENER.tl,on=false,last=0,noop=function(){};
