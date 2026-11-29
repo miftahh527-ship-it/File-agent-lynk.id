@@ -1,0 +1,1525 @@
+{
+"a2": {
+"judul": "Apa itu El Niño",
+"durasi": 35.0,
+"frasa": [
+{
+"at": 0.0,
+"sampai": 3.15,
+"teks": "Bayangkan Samudra Pasifik seperti bak mandi raksasa",
+"kunci": {
+"Samudra": "air",
+"Pasifik": "air"
+}
+},
+{
+"at": 3.15,
+"sampai": 4.73,
+"teks": "Dalam kondisi normal",
+"kunci": {}
+},
+{
+"at": 4.73,
+"sampai": 6.65,
+"teks": "angin bertiup dari timur ke barat",
+"kunci": {}
+},
+{
+"at": 6.65,
+"sampai": 9.63,
+"teks": "mendorong air laut yang hangat ke arah Indonesia",
+"kunci": {
+"air": "air",
+"laut": "air",
+"Indonesia": "darat"
+}
+},
+{
+"at": 9.63,
+"sampai": 12.19,
+"teks": "Air hangat ini menguap, jadi awan",
+"kunci": {
+"Air": "air",
+"awan": "air"
+}
+},
+{
+"at": 12.19,
+"sampai": 15.07,
+"teks": "lalu turun sebagai hujan di negeri kita",
+"kunci": {
+"hujan": "air"
+}
+},
+{
+"at": 15.07,
+"sampai": 17.06,
+"teks": "Tapi saat El Niño datang",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya"
+}
+},
+{
+"at": 17.06,
+"sampai": 18.57,
+"teks": "angin itu MELEMAH",
+"kunci": {
+"MELEMAH": "bahaya"
+}
+},
+{
+"at": 18.57,
+"sampai": 21.54,
+"teks": "Air hangat berbalik ke tengah dan timur Pasifik",
+"kunci": {
+"Air": "air",
+"Pasifik": "air"
+}
+},
+{
+"at": 21.54,
+"sampai": 23.71,
+"teks": "mendekati Amerika Selatan",
+"kunci": {
+"Amerika": "darat",
+"Selatan": "darat"
+}
+},
+{
+"at": 23.71,
+"sampai": 24.86,
+"teks": "Dan awan hujan",
+"kunci": {
+"awan": "air",
+"hujan": "air"
+}
+},
+{
+"at": 24.86,
+"sampai": 26.3,
+"teks": "ikut pindah ke sana",
+"kunci": {}
+},
+{
+"at": 26.3,
+"sampai": 29.85,
+"teks": "Akibatnya, Indonesia kebagian hujan lebih sedikit",
+"kunci": {
+"Indonesia": "darat",
+"hujan": "air"
+}
+},
+{
+"at": 29.85,
+"sampai": 33.78,
+"teks": "Itulah kenapa El Niño identik dengan kemarau panjang",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya",
+"kemarau": "bahaya"
+}
+},
+{
+"at": 33.78,
+"sampai": 35.0,
+"teks": "dan kebakaran hutan",
+"kunci": {
+"kebakaran": "bahaya"
+}
+}
+]
+},
+"a3": {
+"judul": "Kenapa 2026 berbeda",
+"durasi": 60.03,
+"frasa": [
+{
+"at": 0.0,
+"sampai": 3.07,
+"teks": "Lalu, apa yang bikin tahun ini istimewa?",
+"kunci": {}
+},
+{
+"at": 3.07,
+"sampai": 7.99,
+"teks": "Ilmuwan mengukur kekuatan El Niño dari suhu laut di satu kotak di tengah Pasifik",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya",
+"laut": "air"
+}
+},
+{
+"at": 7.99,
+"sampai": 9.79,
+"teks": "namanya Niño 3.4",
+"kunci": {
+"Niño": "bahaya",
+"3.4": "bahaya"
+}
+},
+{
+"at": 9.79,
+"sampai": 12.6,
+"teks": "Pada September 2026",
+"kunci": {
+"2026": "bahaya"
+}
+},
+{
+"at": 12.6,
+"sampai": 18.47,
+"teks": "Copernicus mencatat suhu permukaan laut di kotak itu mencapai 29,7 °C",
+"kunci": {
+"laut": "air",
+"29,7": "bahaya"
+}
+},
+{
+"at": 18.47,
+"sampai": 21.55,
+"teks": "Angka ini melampaui puncak El Niño kuat sebelumnya",
+"kunci": {
+"puncak": "bahaya",
+"El": "bahaya",
+"Niño": "bahaya"
+}
+},
+{
+"at": 21.55,
+"sampai": 23.75,
+"teks": "termasuk tahun '97",
+"kunci": {
+"'97": "bahaya"
+}
+},
+{
+"at": 23.75,
+"sampai": 25.05,
+"teks": "dan 2015",
+"kunci": {
+"2015": "bahaya"
+}
+},
+{
+"at": 25.05,
+"sampai": 29.55,
+"teks": "Para ilmuwan masih berdebat apakah ini benar-benar yang terkuat",
+"kunci": {
+"terkuat": "bahaya"
+}
+},
+{
+"at": 29.55,
+"sampai": 32.75,
+"teks": "karena laut kita memang sudah lebih panas dari dulu",
+"kunci": {
+"laut": "air",
+"panas": "bahaya"
+}
+},
+{
+"at": 32.75,
+"sampai": 36.02,
+"teks": "Tapi WMO menyebut El Niño ini berpotensi jadi yang terkuat",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya",
+"terkuat": "bahaya"
+}
+},
+{
+"at": 36.02,
+"sampai": 39.09,
+"teks": "setidaknya sejak tahun 1950",
+"kunci": {
+"1950": "bahaya"
+}
+},
+{
+"at": 39.09,
+"sampai": 41.5,
+"teks": "Efeknya terasa ke seluruh dunia",
+"kunci": {}
+},
+{
+"at": 41.5,
+"sampai": 44.49,
+"teks": "Januari sampai September 2026",
+"kunci": {
+"2026": "bahaya"
+}
+},
+{
+"at": 44.49,
+"sampai": 51.45,
+"teks": "suhu rata-rata Bumi sekitar 1,47 °C lebih panas dari masa sebelum revolusi industri",
+"kunci": {
+"Bumi": "darat",
+"1,47": "bahaya",
+"panas": "bahaya"
+}
+},
+{
+"at": 51.45,
+"sampai": 56.28,
+"teks": "Dan karena suhu global biasanya menyusul beberapa bulan setelah puncak El Niño",
+"kunci": {
+"puncak": "bahaya",
+"El": "bahaya",
+"Niño": "bahaya"
+}
+},
+{
+"at": 56.28,
+"sampai": 60.03,
+"teks": "tahun 2027 diperkirakan bisa lebih panas lagi",
+"kunci": {
+"2027": "bahaya",
+"panas": "bahaya"
+}
+}
+]
+},
+"a4": {
+"judul": "Bukan cuma El Niño: Bumi sudah lebih panas",
+"durasi": 51.41,
+"frasa": [
+{
+"at": 0.0,
+"sampai": 2.76,
+"teks": "Tapi ada satu hal yang sering terlewat",
+"kunci": {}
+},
+{
+"at": 2.76,
+"sampai": 4.31,
+"teks": "El Niño bukan barang baru",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya"
+}
+},
+{
+"at": 4.31,
+"sampai": 7.32,
+"teks": "Ia datang dan pergi setiap 2–7 tahun",
+"kunci": {
+"2–7": "bahaya"
+}
+},
+{
+"at": 7.32,
+"sampai": 9.33,
+"teks": "sudah sejak ribuan tahun lalu",
+"kunci": {}
+},
+{
+"at": 9.33,
+"sampai": 11.97,
+"teks": "Yang berbeda sekarang adalah panggungnya",
+"kunci": {}
+},
+{
+"at": 11.97,
+"sampai": 14.46,
+"teks": "Menurut WMO, 12 tahun terakhir",
+"kunci": {
+"12": "bahaya"
+}
+},
+{
+"at": 14.46,
+"sampai": 17.73,
+"teks": "dari 2015 sampai 2026",
+"kunci": {
+"2015": "bahaya",
+"2026": "bahaya"
+}
+},
+{
+"at": 17.73,
+"sampai": 20.62,
+"teks": "adalah yang terpanas sejak pengukuran modern",
+"kunci": {
+"terpanas": "bahaya"
+}
+},
+{
+"at": 20.62,
+"sampai": 22.75,
+"teks": "Bahkan 2025",
+"kunci": {
+"2025": "bahaya"
+}
+},
+{
+"at": 22.75,
+"sampai": 25.68,
+"teks": "yang sempat diwarnai La Niña yang sifatnya mendinginkan",
+"kunci": {}
+},
+{
+"at": 25.68,
+"sampai": 28.25,
+"teks": "tetap masuk tiga besar tahun terpanas",
+"kunci": {
+"terpanas": "bahaya"
+}
+},
+{
+"at": 28.25,
+"sampai": 30.68,
+"teks": "Cara gampang memahaminya begini",
+"kunci": {}
+},
+{
+"at": 30.68,
+"sampai": 33.33,
+"teks": "El Niño tidak menciptakan panas baru",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya",
+"panas": "bahaya"
+}
+},
+{
+"at": 33.33,
+"sampai": 37.28,
+"teks": "Ia memindahkan dan melepaskan panas yang sudah tersimpan di lautan",
+"kunci": {
+"panas": "bahaya",
+"lautan": "air"
+}
+},
+{
+"at": 37.28,
+"sampai": 41.65,
+"teks": "Dan lautan kita sekarang menyimpan panas lebih banyak dari sebelumnya",
+"kunci": {
+"lautan": "air",
+"panas": "bahaya"
+}
+},
+{
+"at": 41.65,
+"sampai": 47.11,
+"teks": "Jadi El Niño 2026 itu seperti api kompor yang dibesarkan",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya",
+"2026": "bahaya"
+}
+},
+{
+"at": 47.11,
+"sampai": 49.55,
+"teks": "di bawah panci yang airnya sudah hangat",
+"kunci": {}
+},
+{
+"at": 49.55,
+"sampai": 51.1,
+"teks": "Mendidihnya jauh lebih cepat",
+"kunci": {
+"Mendidihnya": "bahaya"
+}
+}
+]
+},
+"a5": {
+"judul": "Musim hujan telat",
+"durasi": 51.8,
+"frasa": [
+{
+"at": 0.0,
+"sampai": 3.74,
+"teks": "Di Indonesia, El Niño tidak bekerja sendirian",
+"kunci": {
+"Indonesia": "darat",
+"El": "bahaya",
+"Niño": "bahaya"
+}
+},
+{
+"at": 3.74,
+"sampai": 7.06,
+"teks": "Di Samudra Hindia ada fenomena yang disebut IOD",
+"kunci": {
+"Samudra": "air",
+"Hindia": "air"
+}
+},
+{
+"at": 7.06,
+"sampai": 8.7,
+"teks": "atau Dipol Samudra Hindia",
+"kunci": {
+"Samudra": "air",
+"Hindia": "air"
+}
+},
+{
+"at": 8.7,
+"sampai": 10.37,
+"teks": "Saat fasenya positif",
+"kunci": {}
+},
+{
+"at": 10.37,
+"sampai": 13.29,
+"teks": "laut di dekat Sumatra dan Jawa jadi lebih dingin",
+"kunci": {
+"laut": "air",
+"Sumatra": "darat",
+"Jawa": "darat"
+}
+},
+{
+"at": 13.29,
+"sampai": 15.67,
+"teks": "dan awan hujan makin susah terbentuk",
+"kunci": {
+"awan": "air",
+"hujan": "air"
+}
+},
+{
+"at": 15.67,
+"sampai": 18.36,
+"teks": "Per September, BMKG mencatat IOD masih netral",
+"kunci": {}
+},
+{
+"at": 18.36,
+"sampai": 22.22,
+"teks": "tapi berpeluang bergerak ke arah positif sampai akhir tahun",
+"kunci": {}
+},
+{
+"at": 22.22,
+"sampai": 22.77,
+"teks": "Hasilnya?",
+"kunci": {}
+},
+{
+"at": 22.77,
+"sampai": 27.72,
+"teks": "BMKG memprediksi awal musim hujan mundur 20–30 hari",
+"kunci": {
+"hujan": "air",
+"mundur": "bahaya",
+"20–30": "bahaya"
+}
+},
+{
+"at": 27.72,
+"sampai": 30.45,
+"teks": "di 529 zona musim",
+"kunci": {
+"529": "bahaya"
+}
+},
+{
+"at": 30.45,
+"sampai": 34.33,
+"teks": "Itu sekitar 61% wilayah Indonesia",
+"kunci": {
+"61%": "bahaya",
+"Indonesia": "darat"
+}
+},
+{
+"at": 34.33,
+"sampai": 34.93,
+"teks": "Bahkan",
+"kunci": {}
+},
+{
+"at": 34.93,
+"sampai": 38.75,
+"teks": "dari 110 zona yang biasanya basah sepanjang tahun",
+"kunci": {
+"110": "bahaya",
+"basah": "air"
+}
+},
+{
+"at": 38.75,
+"sampai": 42.28,
+"teks": "98 ikut merasakan kemarau",
+"kunci": {
+"98": "bahaya",
+"kemarau": "bahaya"
+}
+},
+{
+"at": 42.28,
+"sampai": 45.21,
+"teks": "Buat petani, ini berarti musim tanam mundur",
+"kunci": {
+"petani": "darat",
+"mundur": "bahaya"
+}
+},
+{
+"at": 45.21,
+"sampai": 47.94,
+"teks": "Buat kita semua, artinya udara lebih panas",
+"kunci": {
+"panas": "bahaya"
+}
+},
+{
+"at": 47.94,
+"sampai": 49.03,
+"teks": "air sumur menipis",
+"kunci": {
+"air": "air"
+}
+},
+{
+"at": 49.03,
+"sampai": 51.58,
+"teks": "dan risiko kebakaran lahan lebih lama",
+"kunci": {
+"kebakaran": "bahaya"
+}
+}
+]
+},
+"a6": {
+"judul": "Dari sawah sampai dompet",
+"durasi": 40.83,
+"frasa": [
+{
+"at": 0.0,
+"sampai": 2.45,
+"teks": "Musim hujan yang telat bukan cuma soal cuaca",
+"kunci": {
+"hujan": "air"
+}
+},
+{
+"at": 2.45,
+"sampai": 4.73,
+"teks": "Ia merembet sampai ke dapur kita",
+"kunci": {}
+},
+{
+"at": 4.73,
+"sampai": 7.25,
+"teks": "Kalau petani terlambat menanam",
+"kunci": {
+"petani": "darat"
+}
+},
+{
+"at": 7.25,
+"sampai": 9.03,
+"teks": "panen juga ikut mundur",
+"kunci": {
+"mundur": "bahaya"
+}
+},
+{
+"at": 9.03,
+"sampai": 11.48,
+"teks": "Di sela waktu itu, pasokan beras, sayur",
+"kunci": {}
+},
+{
+"at": 11.48,
+"sampai": 12.88,
+"teks": "dan cabai bisa menipis",
+"kunci": {}
+},
+{
+"at": 12.88,
+"sampai": 15.16,
+"teks": "dan harga di pasar bisa ikut naik",
+"kunci": {
+"naik": "bahaya"
+}
+},
+{
+"at": 15.16,
+"sampai": 17.04,
+"teks": "Ini pernah terjadi",
+"kunci": {}
+},
+{
+"at": 17.04,
+"sampai": 19.14,
+"teks": "Saat El Niño 2023",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya",
+"2023": "bahaya"
+}
+},
+{
+"at": 19.14,
+"sampai": 21.98,
+"teks": "harga beras di Indonesia sempat melonjak",
+"kunci": {
+"Indonesia": "darat",
+"melonjak": "bahaya"
+}
+},
+{
+"at": 21.98,
+"sampai": 24.18,
+"teks": "Dampaknya juga bukan cuma pangan",
+"kunci": {}
+},
+{
+"at": 24.18,
+"sampai": 25.23,
+"teks": "Di daerah yang kering",
+"kunci": {
+"kering": "bahaya"
+}
+},
+{
+"at": 25.23,
+"sampai": 27.07,
+"teks": "air bersih jadi lebih sulit",
+"kunci": {
+"air": "air"
+}
+},
+{
+"at": 27.07,
+"sampai": 28.22,
+"teks": "dan lebih mahal",
+"kunci": {}
+},
+{
+"at": 28.22,
+"sampai": 32.4,
+"teks": "Asap kebakaran lahan mengganggu pernapasan, bahkan penerbangan",
+"kunci": {
+"Asap": "bahaya",
+"kebakaran": "bahaya"
+}
+},
+{
+"at": 32.4,
+"sampai": 34.33,
+"teks": "Jadi saat kita bicara El Niño",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya"
+}
+},
+{
+"at": 34.33,
+"sampai": 37.3,
+"teks": "sebenarnya kita sedang bicara soal harga di pasar",
+"kunci": {}
+},
+{
+"at": 37.3,
+"sampai": 38.35,
+"teks": "tagihan bulanan",
+"kunci": {}
+},
+{
+"at": 38.35,
+"sampai": 40.63,
+"teks": "dan udara yang kita hirup setiap hari",
+"kunci": {}
+}
+]
+},
+"a7": {
+"judul": "Paradoksnya: kenapa tetap banjir?",
+"durasi": 57.23,
+"frasa": [
+{
+"at": 0.0,
+"sampai": 2.14,
+"teks": "Nah, ini bagian yang sering bikin bingung",
+"kunci": {}
+},
+{
+"at": 2.14,
+"sampai": 5.97,
+"teks": "El Niño itu mengurangi jumlah hujan secara RATA-RATA",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya",
+"hujan": "air"
+}
+},
+{
+"at": 5.97,
+"sampai": 8.34,
+"teks": "bukan menghapus hujan sama sekali",
+"kunci": {
+"hujan": "air"
+}
+},
+{
+"at": 8.34,
+"sampai": 11.29,
+"teks": "Cuaca harian tetap dipengaruhi hal-hal lokal",
+"kunci": {}
+},
+{
+"at": 11.29,
+"sampai": 13.89,
+"teks": "angin, gelombang atmosfer, bibit siklon",
+"kunci": {
+"siklon": "bahaya"
+}
+},
+{
+"at": 13.89,
+"sampai": 15.68,
+"teks": "dan panas laut di sekitar kita",
+"kunci": {
+"panas": "bahaya",
+"laut": "air"
+}
+},
+{
+"at": 15.68,
+"sampai": 18.77,
+"teks": "Ketika semua faktor itu kebetulan bertemu",
+"kunci": {}
+},
+{
+"at": 18.77,
+"sampai": 20.78,
+"teks": "hujan bisa turun sangat deras",
+"kunci": {
+"hujan": "air"
+}
+},
+{
+"at": 20.78,
+"sampai": 21.85,
+"teks": "dalam waktu singkat",
+"kunci": {}
+},
+{
+"at": 21.85,
+"sampai": 23.89,
+"teks": "Contohnya awal November ini",
+"kunci": {}
+},
+{
+"at": 23.89,
+"sampai": 29.09,
+"teks": "Jawa Timur mencatat 358 mm dalam sehari",
+"kunci": {
+"Jawa": "darat",
+"358": "bahaya"
+}
+},
+{
+"at": 29.09,
+"sampai": 31.28,
+"teks": "dan Bali 300 mm",
+"kunci": {
+"Bali": "darat",
+"300": "bahaya"
+}
+},
+{
+"at": 31.28,
+"sampai": 31.81,
+"teks": "Padahal",
+"kunci": {}
+},
+{
+"at": 31.81,
+"sampai": 36.63,
+"teks": "ambang hujan ekstrem menurut BMKG adalah 150 mm per hari",
+"kunci": {
+"hujan": "air",
+"ekstrem": "bahaya",
+"150": "bahaya"
+}
+},
+{
+"at": 36.63,
+"sampai": 38.53,
+"teks": "Ada satu faktor lagi",
+"kunci": {}
+},
+{
+"at": 38.53,
+"sampai": 42.09,
+"teks": "Udara yang lebih panas bisa menampung lebih banyak uap air",
+"kunci": {
+"panas": "bahaya",
+"uap": "air",
+"air": "air"
+}
+},
+{
+"at": 42.09,
+"sampai": 46.57,
+"teks": "kira-kira 7% lebih banyak untuk setiap kenaikan 1 °C",
+"kunci": {
+"7%": "bahaya",
+"1": "bahaya"
+}
+},
+{
+"at": 46.57,
+"sampai": 48.36,
+"teks": "Jadi saat hujan akhirnya turun",
+"kunci": {
+"hujan": "air"
+}
+},
+{
+"at": 48.36,
+"sampai": 50.02,
+"teks": "ia cenderung lebih lebat",
+"kunci": {}
+},
+{
+"at": 50.02,
+"sampai": 53.58,
+"teks": "Ditambah tanah yang kering dan keras setelah kemarau panjang",
+"kunci": {
+"kering": "bahaya",
+"kemarau": "bahaya"
+}
+},
+{
+"at": 53.58,
+"sampai": 55.22,
+"teks": "air tidak sempat meresap",
+"kunci": {
+"air": "air"
+}
+},
+{
+"at": 55.22,
+"sampai": 57.01,
+"teks": "dan langsung mengalir jadi banjir",
+"kunci": {
+"banjir": "air"
+}
+}
+]
+},
+"a8": {
+"judul": "Kering dan banjir di minggu yang sama",
+"durasi": 41.64,
+"frasa": [
+{
+"at": 0.0,
+"sampai": 4.63,
+"teks": "Kondisi ini membuat Indonesia seperti hidup di dua musim sekaligus",
+"kunci": {
+"Indonesia": "darat"
+}
+},
+{
+"at": 4.63,
+"sampai": 6.96,
+"teks": "Ambil contoh pertengahan November",
+"kunci": {}
+},
+{
+"at": 6.96,
+"sampai": 8.37,
+"teks": "Kamis, 12 November",
+"kunci": {
+"12": "bahaya"
+}
+},
+{
+"at": 8.37,
+"sampai": 11.54,
+"teks": "sungai meluap di Besitang, Langkat, Sumatra Utara",
+"kunci": {
+"sungai": "air",
+"meluap": "air",
+"Besitang": "darat"
+}
+},
+{
+"at": 11.54,
+"sampai": 12.95,
+"teks": "Ratusan rumah terdampak",
+"kunci": {}
+},
+{
+"at": 12.95,
+"sampai": 14.64,
+"teks": "Sehari sebelumnya",
+"kunci": {}
+},
+{
+"at": 14.64,
+"sampai": 17.64,
+"teks": "sekitar 6 hektare lahan terbakar di Konawe",
+"kunci": {
+"6": "bahaya",
+"terbakar": "bahaya",
+"Konawe": "darat"
+}
+},
+{
+"at": 17.64,
+"sampai": 19.25,
+"teks": "Sulawesi Tenggara",
+"kunci": {}
+},
+{
+"at": 19.25,
+"sampai": 20.82,
+"teks": "BMKG sudah mengingatkan",
+"kunci": {}
+},
+{
+"at": 20.82,
+"sampai": 24.7,
+"teks": "cuaca ekstrem basah dan ancaman kekeringan bisa terjadi bersamaan",
+"kunci": {
+"ekstrem": "bahaya",
+"basah": "air"
+}
+},
+{
+"at": 24.7,
+"sampai": 26.47,
+"teks": "di wilayah yang berbeda",
+"kunci": {}
+},
+{
+"at": 26.47,
+"sampai": 29.65,
+"teks": "Belum lagi bibit siklon tropis di sekitar Indonesia",
+"kunci": {
+"siklon": "bahaya",
+"Indonesia": "darat"
+}
+},
+{
+"at": 29.65,
+"sampai": 33.34,
+"teks": "yang bisa tiba-tiba menambah hujan lebat dan angin kencang",
+"kunci": {
+"hujan": "air"
+}
+},
+{
+"at": 33.34,
+"sampai": 36.34,
+"teks": "Artinya, patokan lama sudah November, pasti hujan",
+"kunci": {
+"hujan": "air"
+}
+},
+{
+"at": 36.34,
+"sampai": 38.18,
+"teks": "tidak bisa lagi dipegang",
+"kunci": {}
+},
+{
+"at": 38.18,
+"sampai": 41.64,
+"teks": "Kita perlu mengecek kondisi wilayah kita sendiri",
+"kunci": {}
+}
+]
+},
+"a9": {
+"judul": "Angka bencana tahun ini",
+"durasi": 33.41,
+"frasa": [
+{
+"at": 0.0,
+"sampai": 2.82,
+"teks": "Data BNPB menunjukkan betapa seriusnya ini",
+"kunci": {}
+},
+{
+"at": 2.82,
+"sampai": 7.64,
+"teks": "Dari awal Januari sampai 20 November 2026",
+"kunci": {
+"20": "bahaya",
+"2026": "bahaya"
+}
+},
+{
+"at": 7.64,
+"sampai": 12.58,
+"teks": "tercatat 2.418 kejadian bencana di Indonesia",
+"kunci": {
+"2.418": "bahaya",
+"bencana": "bahaya",
+"Indonesia": "darat"
+}
+},
+{
+"at": 12.58,
+"sampai": 13.64,
+"teks": "Hampir semuanya",
+"kunci": {}
+},
+{
+"at": 13.64,
+"sampai": 16.11,
+"teks": "lebih dari 99%",
+"kunci": {
+"99%": "bahaya"
+}
+},
+{
+"at": 16.11,
+"sampai": 18.29,
+"teks": "berhubungan dengan cuaca dan air",
+"kunci": {
+"air": "air"
+}
+},
+{
+"at": 18.29,
+"sampai": 20.76,
+"teks": "Banjir saja, sampai pertengahan November",
+"kunci": {
+"Banjir": "air"
+}
+},
+{
+"at": 20.76,
+"sampai": 23.95,
+"teks": "sudah lebih dari 640 kali",
+"kunci": {
+"640": "bahaya"
+}
+},
+{
+"at": 23.95,
+"sampai": 25.43,
+"teks": "Dan puncak musim hujan",
+"kunci": {
+"puncak": "bahaya",
+"hujan": "air"
+}
+},
+{
+"at": 25.43,
+"sampai": 26.69,
+"teks": "belum datang",
+"kunci": {}
+},
+{
+"at": 26.69,
+"sampai": 30.92,
+"teks": "BMKG memperkirakan puncaknya jatuh pada Desember 2026",
+"kunci": {
+"2026": "bahaya"
+}
+},
+{
+"at": 30.92,
+"sampai": 33.41,
+"teks": "sampai Februari 2027",
+"kunci": {
+"2027": "bahaya"
+}
+}
+]
+},
+"a10": {
+"judul": "Yang bisa kamu lakukan",
+"durasi": 37.96,
+"frasa": [
+{
+"at": 0.0,
+"sampai": 0.37,
+"teks": "Jadi",
+"kunci": {}
+},
+{
+"at": 0.37,
+"sampai": 3.47,
+"teks": "apa yang perlu disiapkan sebelum puncak musim hujan?",
+"kunci": {
+"puncak": "bahaya",
+"hujan": "air"
+}
+},
+{
+"at": 3.47,
+"sampai": 6.12,
+"teks": "Pertama, pantau peringatan dini BMKG",
+"kunci": {}
+},
+{
+"at": 6.12,
+"sampai": 8.02,
+"teks": "Lewat aplikasi Info BMKG",
+"kunci": {}
+},
+{
+"at": 8.02,
+"sampai": 11.86,
+"teks": "kamu bisa melihat peringatan cuaca sampai tingkat kecamatan",
+"kunci": {
+"kecamatan": "darat"
+}
+},
+{
+"at": 11.86,
+"sampai": 13.9,
+"teks": "untuk beberapa jam ke depan",
+"kunci": {}
+},
+{
+"at": 13.9,
+"sampai": 16.61,
+"teks": "Kedua, bersihkan saluran air dan talang",
+"kunci": {
+"air": "air"
+}
+},
+{
+"at": 16.61,
+"sampai": 18.25,
+"teks": "sebelum hujan makin sering",
+"kunci": {
+"hujan": "air"
+}
+},
+{
+"at": 18.25,
+"sampai": 21.83,
+"teks": "Ketiga, kenali jalur evakuasi di lingkunganmu",
+"kunci": {}
+},
+{
+"at": 21.83,
+"sampai": 25.25,
+"teks": "apalagi kalau tinggal dekat sungai atau lereng",
+"kunci": {
+"sungai": "air"
+}
+},
+{
+"at": 25.25,
+"sampai": 26.78,
+"teks": "Keempat, siapkan tas siaga",
+"kunci": {}
+},
+{
+"at": 26.78,
+"sampai": 29.85,
+"teks": "dokumen penting dalam plastik, senter, obat",
+"kunci": {}
+},
+{
+"at": 29.85,
+"sampai": 30.75,
+"teks": "dan air minum",
+"kunci": {
+"air": "air"
+}
+},
+{
+"at": 30.75,
+"sampai": 31.74,
+"teks": "Dan kelima",
+"kunci": {}
+},
+{
+"at": 31.74,
+"sampai": 34.56,
+"teks": "musim hujan juga musimnya demam berdarah",
+"kunci": {
+"hujan": "air",
+"demam": "bahaya",
+"berdarah": "bahaya"
+}
+},
+{
+"at": 34.56,
+"sampai": 37.72,
+"teks": "Jangan biarkan ada genangan air di sekitar rumah",
+"kunci": {
+"genangan": "air",
+"air": "air"
+}
+}
+]
+},
+"a11": {
+"judul": "Penutup",
+"durasi": 28.6,
+"frasa": [
+{
+"at": 0.0,
+"sampai": 2.81,
+"teks": "El Niño adalah siklus alam yang akan berlalu",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya"
+}
+},
+{
+"at": 2.81,
+"sampai": 4.26,
+"teks": "Tapi kali ini",
+"kunci": {}
+},
+{
+"at": 4.26,
+"sampai": 8.49,
+"teks": "ia datang di atas Bumi yang sudah lebih panas dari sebelumnya",
+"kunci": {
+"Bumi": "darat",
+"panas": "bahaya"
+}
+},
+{
+"at": 8.49,
+"sampai": 10.95,
+"teks": "dan itu membuat cuaca makin sulit ditebak",
+"kunci": {}
+},
+{
+"at": 10.95,
+"sampai": 12.52,
+"teks": "Kering di satu tempat",
+"kunci": {
+"Kering": "bahaya"
+}
+},
+{
+"at": 12.52,
+"sampai": 13.82,
+"teks": "banjir di tempat lain",
+"kunci": {
+"banjir": "air"
+}
+},
+{
+"at": 13.82,
+"sampai": 15.46,
+"teks": "kadang di minggu yang sama",
+"kunci": {}
+},
+{
+"at": 15.46,
+"sampai": 17.34,
+"teks": "Kalau video ini bermanfaat",
+"kunci": {}
+},
+{
+"at": 17.34,
+"sampai": 20.32,
+"teks": "bagikan ke keluarga yang tinggal di daerah rawan banjir",
+"kunci": {
+"banjir": "air"
+}
+},
+{
+"at": 20.32,
+"sampai": 22.32,
+"teks": "Dan tulis di kolom komentar",
+"kunci": {}
+},
+{
+"at": 22.32,
+"sampai": 25.13,
+"teks": "di daerahmu sekarang sudah masuk musim hujan",
+"kunci": {
+"hujan": "air"
+}
+},
+{
+"at": 25.13,
+"sampai": 26.18,
+"teks": "atau masih panas?",
+"kunci": {
+"panas": "bahaya"
+}
+},
+{
+"at": 26.18,
+"sampai": 28.39,
+"teks": "Sampai jumpa di video berikutnya",
+"kunci": {}
+}
+]
+},
+"s1": {
+"judul": "Short: El Niño pecah rekor, kok malah banjir?",
+"durasi": 43.65,
+"frasa": [
+{
+"at": 0.0,
+"sampai": 1.22,
+"teks": "El Niño pecah rekor",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya",
+"rekor": "bahaya"
+}
+},
+{
+"at": 1.22,
+"sampai": 3.55,
+"teks": "tapi Indonesia malah BANJIR?",
+"kunci": {
+"Indonesia": "darat",
+"BANJIR": "air"
+}
+},
+{
+"at": 3.55,
+"sampai": 6.75,
+"teks": "Tahun ini, suhu laut Pasifik memecahkan rekor",
+"kunci": {
+"laut": "air",
+"Pasifik": "air",
+"rekor": "bahaya"
+}
+},
+{
+"at": 6.75,
+"sampai": 7.53,
+"teks": "Biasanya",
+"kunci": {}
+},
+{
+"at": 7.53,
+"sampai": 10.48,
+"teks": "El Niño bikin awan hujan kabur dari Indonesia",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya",
+"awan": "air"
+}
+},
+{
+"at": 10.48,
+"sampai": 11.27,
+"teks": "Makanya",
+"kunci": {}
+},
+{
+"at": 11.27,
+"sampai": 14.05,
+"teks": "awal musim hujan mundur sampai 30 hari",
+"kunci": {
+"hujan": "air",
+"mundur": "bahaya",
+"30": "bahaya"
+}
+},
+{
+"at": 14.05,
+"sampai": 16.85,
+"teks": "di 61% wilayah kita",
+"kunci": {
+"61%": "bahaya"
+}
+},
+{
+"at": 16.85,
+"sampai": 17.37,
+"teks": "Tapi",
+"kunci": {}
+},
+{
+"at": 17.37,
+"sampai": 19.97,
+"teks": "El Niño cuma mengurangi RATA-RATA hujan",
+"kunci": {
+"El": "bahaya",
+"Niño": "bahaya",
+"hujan": "air"
+}
+},
+{
+"at": 19.97,
+"sampai": 21.91,
+"teks": "Saat angin dan laut lokal mendukung",
+"kunci": {
+"laut": "air"
+}
+},
+{
+"at": 21.91,
+"sampai": 24.04,
+"teks": "hujan bisa tumpah sekaligus",
+"kunci": {
+"hujan": "air"
+}
+},
+{
+"at": 24.04,
+"sampai": 25.26,
+"teks": "Awal November",
+"kunci": {}
+},
+{
+"at": 25.26,
+"sampai": 30.04,
+"teks": "Jawa Timur kena 358 mm dalam SEHARI",
+"kunci": {
+"Jawa": "darat",
+"358": "bahaya"
+}
+},
+{
+"at": 30.04,
+"sampai": 32.76,
+"teks": "Tanah yang kering dan keras nggak sempat menyerap",
+"kunci": {
+"kering": "bahaya"
+}
+},
+{
+"at": 32.76,
+"sampai": 34.33,
+"teks": "Airnya langsung jadi banjir",
+"kunci": {
+"banjir": "air"
+}
+},
+{
+"at": 34.33,
+"sampai": 37.29,
+"teks": "Dan puncak hujan baru datang Desember sampai Februari",
+"kunci": {
+"puncak": "bahaya",
+"hujan": "air"
+}
+},
+{
+"at": 37.29,
+"sampai": 38.58,
+"teks": "Cek peringatan BMKG",
+"kunci": {}
+},
+{
+"at": 38.58,
+"sampai": 40.67,
+"teks": "dan bersihkan selokan dari sekarang",
+"kunci": {}
+},
+{
+"at": 40.67,
+"sampai": 43.65,
+"teks": "Penjelasan lengkapnya, ada di video panjang",
+"kunci": {}
+}
+]
+}
+}

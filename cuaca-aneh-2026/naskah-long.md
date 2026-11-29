@@ -1,0 +1,50 @@
+# Naskah final video long — "El Niño Terkuat, Tapi Kenapa Indonesia Malah Banjir?"
+
+Suara: Mawar (`4Yq4ejKhkWeLHtZevhaz`), model `eleven_v4`, tag intonasi dalam [kurung siku].
+Satu adegan = satu klip (`assets/audio/aN.mp3`). Adegan 1 = vo1–vo4 (lihat vo-script.md).
+Angka ditulis dengan kata di naskah suara; di layar ditulis dengan angka.
+
+## Perubahan dari brief (alasan: data harus valid)
+- Adegan 3: "rekor 2015 +2,72 °C" (sumber tidak ditemukan) → Copernicus: Niño 3.4 mencapai 29,7 °C pada Sept 2026,
+  melampaui puncak El Niño kuat sebelumnya (1997, 2015). "Terkuat dalam ribuan tahun" → WMO: berpotensi terkuat sejak setidaknya 1950,
+  plus catatan bahwa ilmuwan masih berdebat.
+- Adegan 4: "sebelas tahun terakhir" → WMO COP31: 12 tahun terakhir (2015–2026) terpanas. "Lautan terpanas yang pernah diukur" → "menyimpan panas lebih banyak".
+- Adegan 5: IOD → per Sept masih netral (+0,376), berpeluang ke positif (BMKG). 98 dari 110 ZOM bertipe basah.
+- Adegan 6: kutipan Kepala BMKG soal inflasi (tidak terverifikasi) → contoh El Niño 2023 & kenaikan harga beras.
+- Adegan 7: "setara hujan sebulan" (tidak terverifikasi) → ambang hujan ekstrem BMKG 150 mm/hari; +~7% uap air per 1 °C (Clausius–Clapeyron).
+- Adegan 8: Langkat (12 Nov, Besitang) & Konawe (11 Nov, ±6 ha) — BNPB 13 Nov.
+- Adegan 9: 2.418 bencana s.d. 20 Nov, >99% hidrometeorologi; banjir >640 kali (644 per 18 Nov). Rincian cuaca ekstrem/longsor dihapus (angka per 18 Nov tidak terverifikasi).
+- Adegan 10: "sebelum Desember" → "sebelum puncak musim hujan"; peringatan dini lewat aplikasi Info BMKG.
+
+## a2 — Apa itu El Niño
+[warmly] Bayangkan Samudra Pasifik seperti bak mandi raksasa. Dalam kondisi normal, angin bertiup dari timur ke barat... mendorong air laut yang hangat ke arah Indonesia. Air hangat ini menguap, jadi awan, lalu turun sebagai hujan di negeri kita. [curious] Tapi saat El Nino datang... angin itu MELEMAH. Air hangat berbalik ke tengah dan timur Pasifik, mendekati Amerika Selatan. Dan awan hujan... ikut pindah ke sana. [serious] Akibatnya, Indonesia kebagian hujan lebih sedikit. Itulah kenapa El Nino identik dengan kemarau panjang, dan kebakaran hutan.
+
+## a3 — Kenapa 2026 berbeda
+[curious] Lalu, apa yang bikin tahun ini istimewa? Ilmuwan mengukur kekuatan El Nino dari suhu laut di satu kotak di tengah Pasifik, namanya Nino tiga koma empat. [serious] Pada September dua ribu dua puluh enam, Copernicus mencatat suhu permukaan laut di kotak itu mencapai dua puluh sembilan koma tujuh derajat Celsius. Angka ini melampaui puncak El Nino kuat sebelumnya, termasuk tahun sembilan puluh tujuh, dan dua ribu lima belas. [cautiously] Para ilmuwan masih berdebat apakah ini benar-benar yang terkuat, karena laut kita memang sudah lebih panas dari dulu. Tapi WMO menyebut El Nino ini berpotensi jadi yang terkuat, setidaknya sejak tahun sembilan belas lima puluh. [dramatically] Efeknya terasa ke seluruh dunia. Januari sampai September dua ribu dua puluh enam, suhu rata-rata Bumi sekitar satu koma empat tujuh derajat lebih panas dari masa sebelum revolusi industri. Dan karena suhu global biasanya menyusul beberapa bulan setelah puncak El Nino... tahun dua ribu dua puluh tujuh diperkirakan bisa lebih panas lagi.
+
+## a4 — Bukan cuma El Niño: Bumi sudah lebih panas
+[curious] Tapi ada satu hal yang sering terlewat. El Nino bukan barang baru. Ia datang dan pergi setiap dua sampai tujuh tahun, sudah sejak ribuan tahun lalu. [serious] Yang berbeda sekarang adalah panggungnya. Menurut WMO, dua belas tahun terakhir, dari dua ribu lima belas sampai dua ribu dua puluh enam, adalah yang terpanas sejak pengukuran modern. Bahkan dua ribu dua puluh lima, yang sempat diwarnai La Nina yang sifatnya mendinginkan, tetap masuk tiga besar tahun terpanas. [warmly] Cara gampang memahaminya begini. El Nino tidak menciptakan panas baru. Ia memindahkan dan melepaskan panas yang sudah tersimpan di lautan. Dan lautan kita sekarang menyimpan panas lebih banyak dari sebelumnya. [dramatically] Jadi El Nino dua ribu dua puluh enam itu seperti api kompor yang dibesarkan... di bawah panci yang airnya sudah hangat. Mendidihnya jauh lebih cepat.
+
+## a5 — Musim hujan telat
+[serious] Di Indonesia, El Nino tidak bekerja sendirian. Di Samudra Hindia ada fenomena yang disebut IOD, atau Dipol Samudra Hindia. Saat fasenya positif, laut di dekat Sumatra dan Jawa jadi lebih dingin, dan awan hujan makin susah terbentuk. Per September, BMKG mencatat IOD masih netral, tapi berpeluang bergerak ke arah positif sampai akhir tahun. [curious] Hasilnya? BMKG memprediksi awal musim hujan mundur dua puluh sampai tiga puluh hari, di lima ratus dua puluh sembilan zona musim. Itu sekitar enam puluh satu persen wilayah Indonesia. [surprised] Bahkan, dari seratus sepuluh zona yang biasanya basah sepanjang tahun... sembilan puluh delapan ikut merasakan kemarau. [warmly] Buat petani, ini berarti musim tanam mundur. Buat kita semua, artinya udara lebih panas, air sumur menipis, dan risiko kebakaran lahan lebih lama.
+
+## a6 — Dari sawah sampai dompet
+[curious] Musim hujan yang telat bukan cuma soal cuaca. Ia merembet sampai ke dapur kita. [serious] Kalau petani terlambat menanam, panen juga ikut mundur. Di sela waktu itu, pasokan beras, sayur, dan cabai bisa menipis... dan harga di pasar bisa ikut naik. Ini pernah terjadi. Saat El Nino dua ribu dua puluh tiga, harga beras di Indonesia sempat melonjak. [cautiously] Dampaknya juga bukan cuma pangan. Di daerah yang kering, air bersih jadi lebih sulit, dan lebih mahal. Asap kebakaran lahan mengganggu pernapasan, bahkan penerbangan. [warmly] Jadi saat kita bicara El Nino, sebenarnya kita sedang bicara soal harga di pasar, tagihan bulanan, dan udara yang kita hirup setiap hari.
+
+## a7 — Paradoksnya: kenapa tetap banjir?
+[mischievously] Nah, ini bagian yang sering bikin bingung. [curious] El Nino itu mengurangi jumlah hujan secara RATA-RATA... bukan menghapus hujan sama sekali. Cuaca harian tetap dipengaruhi hal-hal lokal: angin, gelombang atmosfer, bibit siklon, dan panas laut di sekitar kita. Ketika semua faktor itu kebetulan bertemu, hujan bisa turun sangat deras, dalam waktu singkat. [surprised] Contohnya awal November ini. Jawa Timur mencatat tiga ratus lima puluh delapan milimeter dalam sehari, dan Bali tiga ratus milimeter. Padahal, ambang hujan ekstrem menurut BMKG adalah seratus lima puluh milimeter per hari. [serious] Ada satu faktor lagi. Udara yang lebih panas bisa menampung lebih banyak uap air, kira-kira tujuh persen lebih banyak untuk setiap kenaikan satu derajat. Jadi saat hujan akhirnya turun, ia cenderung lebih lebat. [dramatically] Ditambah tanah yang kering dan keras setelah kemarau panjang... air tidak sempat meresap, dan langsung mengalir jadi banjir.
+
+## a8 — Kering dan banjir di minggu yang sama
+[curious] Kondisi ini membuat Indonesia seperti hidup di dua musim sekaligus. Ambil contoh pertengahan November. [serious] Kamis, dua belas November, sungai meluap di Besitang, Langkat, Sumatra Utara. Ratusan rumah terdampak. Sehari sebelumnya, sekitar enam hektare lahan terbakar di Konawe, Sulawesi Tenggara. [warmly] BMKG sudah mengingatkan: cuaca ekstrem basah dan ancaman kekeringan bisa terjadi bersamaan, di wilayah yang berbeda. Belum lagi bibit siklon tropis di sekitar Indonesia, yang bisa tiba-tiba menambah hujan lebat dan angin kencang. [cautiously] Artinya, patokan lama "sudah November, pasti hujan"... tidak bisa lagi dipegang. Kita perlu mengecek kondisi wilayah kita sendiri.
+
+## a9 — Angka bencana tahun ini
+[serious] Data BNPB menunjukkan betapa seriusnya ini. Dari awal Januari sampai dua puluh November dua ribu dua puluh enam, tercatat dua ribu empat ratus delapan belas kejadian bencana di Indonesia. [dramatically] Hampir semuanya, lebih dari sembilan puluh sembilan persen, berhubungan dengan cuaca dan air. Banjir saja, sampai pertengahan November, sudah lebih dari enam ratus empat puluh kali. [cautiously] Dan puncak musim hujan... belum datang. BMKG memperkirakan puncaknya jatuh pada Desember dua ribu dua puluh enam, sampai Februari dua ribu dua puluh tujuh.
+
+## a10 — Yang bisa kamu lakukan
+[warmly] Jadi, apa yang perlu disiapkan sebelum puncak musim hujan? [excited] Pertama, pantau peringatan dini BMKG. Lewat aplikasi Info BMKG, kamu bisa melihat peringatan cuaca sampai tingkat kecamatan, untuk beberapa jam ke depan. Kedua, bersihkan saluran air dan talang, sebelum hujan makin sering. Ketiga, kenali jalur evakuasi di lingkunganmu, apalagi kalau tinggal dekat sungai atau lereng. Keempat, siapkan tas siaga: dokumen penting dalam plastik, senter, obat, dan air minum. [serious] Dan kelima... musim hujan juga musimnya demam berdarah. Jangan biarkan ada genangan air di sekitar rumah.
+
+## a11 — Penutup
+[warmly] El Nino adalah siklus alam yang akan berlalu. Tapi kali ini, ia datang di atas Bumi yang sudah lebih panas dari sebelumnya... dan itu membuat cuaca makin sulit ditebak. Kering di satu tempat, banjir di tempat lain, kadang di minggu yang sama. [excited] Kalau video ini bermanfaat, bagikan ke keluarga yang tinggal di daerah rawan banjir. [curious] Dan tulis di kolom komentar: di daerahmu sekarang sudah masuk musim hujan... atau masih panas? [warmly] Sampai jumpa di video berikutnya.
+
+## s1 — Short: El Niño pecah rekor, kok malah banjir?
+[surprised] El Nino pecah rekor... tapi Indonesia malah BANJIR? [curious] Tahun ini, suhu laut Pasifik memecahkan rekor. Biasanya, El Nino bikin awan hujan kabur dari Indonesia. [serious] Makanya, awal musim hujan mundur sampai tiga puluh hari, di enam puluh satu persen wilayah kita. [mischievously] Tapi... El Nino cuma mengurangi RATA-RATA hujan. Saat angin dan laut lokal mendukung, hujan bisa tumpah sekaligus. [surprised] Awal November, Jawa Timur kena tiga ratus lima puluh delapan milimeter dalam SEHARI! [serious] Tanah yang kering dan keras nggak sempat menyerap. Airnya langsung jadi banjir. Dan puncak hujan baru datang Desember sampai Februari. [warmly] Cek peringatan BMKG, dan bersihkan selokan dari sekarang. Penjelasan lengkapnya, ada di video panjang.

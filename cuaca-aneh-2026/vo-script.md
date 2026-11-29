@@ -11,18 +11,18 @@ SFX: sfx-swell, sfx-whoosh, sfx-ping, sfx-hujan (eleven_text_to_sound_v2).
 | vo1.mp3 | 0,5 | 7,3 dtk | [curious] Tahun ini... ilmuwan iklim dunia KAGET. [dramatically] Lautan Pasifik memanas — sampai memecahkan REKOR! |
 | vo2.mp3 | 8,4 | 5,8 dtk | [warmly] Fenomena yang namanya El Nino ini... [curious] biasanya justru bikin Indonesia KERING kerontang. |
 | vo3.mp3 | 14,5 | 11,7 dtk | [mischievously] Tapi... coba lihat berita minggu-minggu terakhir. [serious] Banjir di Aceh. Banjir di Langkat. [surprised] Hujan tiga ratus lima puluh delapan milimeter... dalam SEHARI, di Jawa Timur! |
-| vo4.mp3 | 26,6 | 12,7 dtk | [curious] Kok bisa... kemarau panjang dan banjir, terjadi di tahun yang SAMA? [excited] Di video ini, kita bongkar pelan-pelan. [softly] Dan di akhir... ada hal PENTING yang perlu kamu siapkan — sebelum Desember. |
+| vo4.mp3 | 26,6 | 13,6 dtk | [curious] Kok bisa... kemarau panjang dan banjir, terjadi di tahun yang SAMA? [excited] Di video ini, kita bongkar pelan-pelan. [softly] Dan di akhir... ada hal PENTING yang perlu kamu siapkan — sebelum puncak musim hujan. |
 
-Durasi adegan 1: 41 dtk (animasi dipetakan ke jeda kalimat VO lewat `JANGKAR` di src.html).
+Durasi adegan 1: 42 dtk (animasi dipetakan ke jeda kalimat VO lewat `JANGKAR` di src.html).
 
-## Adegan 1 — Hook (0:00–0:41) · video long 16:9
+## Adegan 1 — Hook (0:00–0:42) · video long 16:9
 
 Tahun ini, ilmuwan iklim dunia kaget. Lautan Pasifik memanas sampai memecahkan rekor.
 Fenomena yang namanya El Niño ini biasanya justru bikin Indonesia kering kerontang.
 Tapi coba lihat berita minggu-minggu terakhir. Banjir di Aceh. Banjir di Langkat.
 Hujan 358 milimeter dalam sehari di Jawa Timur.
 Kok bisa, kemarau panjang dan banjir terjadi di tahun yang sama?
-Di video ini, kita bongkar pelan-pelan. Dan di akhir, ada hal penting yang perlu kamu siapkan sebelum Desember.
+Di video ini, kita bongkar pelan-pelan. Dan di akhir, ada hal penting yang perlu kamu siapkan sebelum puncak musim hujan.
 
 ## Koreksi data terhadap brief (berlaku untuk adegan berikutnya)
 
