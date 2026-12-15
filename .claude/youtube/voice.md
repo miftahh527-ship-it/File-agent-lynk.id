@@ -1,14 +1,15 @@
 # voice.md
 
 Dibuat dari 3 Shorts: S017 hujan panas, S019 jari keriput, S024 Geminid dari batu.
-Bagian bertanda (TEBAKAN) disimpulkan dari video, belum dikonfirmasi pemilik channel. Koreksi kalau salah.
+Umur target dan platform sudah dikonfirmasi pemilik channel.
 
 ## Who I am talking to
 
-Satu orang Indonesia yang lagi scroll Shorts di HP, umur belasan sampai 30-an. Pernah ngalamin
+Satu orang Indonesia umur 12-26 tahun (pelajar SMP sampai mahasiswa/fresh graduate) yang lagi scroll Shorts di HP. Pernah ngalamin
 hal sehari-hari (kehujanan pas terik, jari keriput habis mandi, dengar ada hujan meteor) tapi belum
 pernah nanya "kok bisa?". Bukan anak sains, bukan guru. Dia mau jawaban yang bikin "oh, gitu
-ternyata" dalam satu menit, lalu bisa diceritain ulang ke temennya. (TEBAKAN soal umur)
+ternyata" dalam satu menit, lalu bisa diceritain ulang ke temennya. Bahasa harus kebaca anak SMP: istilah sains selalu langsung
+dijelasin pakai benda sehari-hari (alur ban, kelereng, payung).
 
 ## How I actually talk
 
@@ -105,8 +106,8 @@ Pola yang konsisten di ketiganya:
 
 ## My format
 
-- **YouTube Shorts / vertikal 9:16 (1080x1920)**, durasi 50-60 detik. Juga cocok untuk Reels/TikTok
-  (TEBAKAN).
+- **YouTube Shorts / vertikal 9:16 (1080x1920)**, durasi 50-60 detik. Hanya diunggah di YouTube
+  (bukan Reels/TikTok).
 - **Tanpa wajah, tanpa intro, tanpa nama channel di awal.** Voice-over (VO) penuh dari detik 0.
 - **Kode episode**: S0xx-judul-pendek (S017, S019, S024). Satu fenomena sains sehari-hari per video:
   cuaca, tubuh, astronomi.
